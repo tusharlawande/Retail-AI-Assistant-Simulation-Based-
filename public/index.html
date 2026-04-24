@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Retail AI Assistant — Premium Boutique</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="bg-overlay"></div>
+    <div class="app-container">
+        <!-- Sidebar: Reasoning & Status -->
+        <aside class="sidebar">
+            <div class="brand">
+                <h1>AI ASSISTANT</h1>
+                <p>Retail Operations & Concierge</p>
+            </div>
+            
+            <div class="sidebar-section">
+                <h3>Live Reasoning Log</h3>
+                <div id="reasoning-log" class="log-container">
+                    <div class="log-placeholder">Waiting for interaction...</div>
+                </div>
+            </div>
+
+            <div class="sidebar-section">
+                <h3>System Status</h3>
+                <div class="status-grid">
+                    <div class="status-item">
+                        <span class="label">Backend</span>
+                        <span class="value alive">Connected</span>
+                    </div>
+                    <div class="status-item">
+                        <span class="label">Data Source</span>
+                        <span class="value">CSV v1.0</span>
+                    </div>
+                </div>
+            </div>
+            
+            <button id="reset-btn" class="reset-button">Reset Session</button>
+        </aside>
+
+        <!-- Main: Chat Interface -->
+        <main class="chat-main">
+            <header class="chat-header">
+                <div class="concierge-info">
+                    <div class="avatar">AI</div>
+                    <div>
+                        <h2>Store Concierge</h2>
+                        <p>Personal Shopper & Support</p>
+                    </div>
+                </div>
+            </header>
+
+            <div id="chat-history" class="chat-history">
+                <!-- Welcome Message -->
+                <div class="message assistant">
+                    <div class="msg-content">
+                        Hello! Welcome to our premium boutique. I'm your AI concierge. I can help you find the perfect dress or assist with any return enquiries. How may I serve you today?
+                    </div>
+                </div>
+            </div>
+
+            <div class="input-area">
+                <div id="loading-indicator" class="loading hidden">
+                    <div class="dot"></div>
+                    <div class="dot"></div>
+                    <div class="dot"></div>
+                </div>
+                <div class="input-wrapper">
+                    <input type="text" id="user-input" placeholder="Ask about products, sizes, or returns..." autocomplete="off">
+                    <button id="send-btn">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                    </button>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Modals / UI Elements -->
+    <div id="error-toast" class="toast hidden"></div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>

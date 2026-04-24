@@ -1,0 +1,7 @@
+.env
+.python_packages/
+.qodo/
+__pycache__/
+*.pyc
+server.out.log
+server.err.log

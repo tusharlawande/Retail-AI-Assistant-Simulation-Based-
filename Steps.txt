@@ -1,0 +1,7 @@
+python smoke_test.py
+
+$env:RETAIL_ASSISTANT_TODAY='2026-04-24'
+python agent.py
+
+.\run_web_ui.bat
+http://127.0.0.1:8000/
